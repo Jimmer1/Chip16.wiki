@@ -24,7 +24,7 @@ Chip16 has an address stack which is used by branching instructions. Each value 
 
 Chip16 has a 12-bit program counter which holds the address of the instruction currently being executed. The program counter can be modified by jump and function call instructions. At the start of the program, the program counter is defined to have the value of 0.
 
-## Instruction Format
+### Instruction Format
 
 Chip16 uses a fixed width 16-bit instruction format stored high byte first. This means that the instruction 81E1 is represented as:
 
