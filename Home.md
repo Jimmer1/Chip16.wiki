@@ -8,9 +8,9 @@ Worked solutions will be provided for each exercise. In which I will explain the
 
 Some courses may require the use of specific Devices, I will specify which devices are required and in which ports they are configured.
 
-## Course Selection
+# Course Selection
 
-### Recommended Courses
+## Recommended Courses
 
 I highly recommend you complete these courses before attempting the more specialised courses.
 
@@ -18,7 +18,7 @@ I highly recommend you complete these courses before attempting the more special
 
 This course aims to teach students how the Chip16 architecture works by guiding them through writing basic programs in Chip16 assembly language.
 
-### Specific Courses
+## Specific Courses
 
 These courses specialise in different areas and are highly standalone.
 
