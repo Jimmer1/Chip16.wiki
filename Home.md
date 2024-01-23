@@ -14,6 +14,10 @@ Some courses may require the use of specific Devices, I will specify which devic
 
 I highly recommend you complete these courses before attempting the more specialised courses.
 
+### Using The Tools
+
+This course demonstrates how to run machine code programs and how to assemble programs using the bundled assembler.
+
 ### [Beginner](Beginner)
 
 This course aims to teach students how the Chip16 architecture works by guiding them through writing basic programs in Chip16 assembly language.
