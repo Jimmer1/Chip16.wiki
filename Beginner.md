@@ -1,4 +1,4 @@
-# Beginner
+# Course Outline
 
 This course aims to teach students how the Chip16 architecture works by guiding them through writing basic programs in Chip16 assembly language.
 
