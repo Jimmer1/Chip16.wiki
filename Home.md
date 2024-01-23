@@ -14,7 +14,7 @@ Some courses may require the use of specific Devices, I will specify which devic
 
 This course aims to teach students how the Chip16 architecture works by guiding them through writing basic programs in Chip16 assembly language.
 
-### Mathematics
+### [Mathematics](Mathematics)
 
 This course teaches students how to solve mathematical problems while managing the limited memory and compute power of the Chip16 architecture. Areas covered include Number Theory, Fixed Point Arithmetic and others.
 
