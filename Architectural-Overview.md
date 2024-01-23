@@ -1,7 +1,8 @@
-# Chip64
+# Chip16
 
-A modification of the popular Chip8 virtual machine with adjustments to ease writing mathematical programs.
+### Motivation
 
+I wrote this virtual machine as a tool to facilitate learning low level programming techniques while having an easy to learn instruction set. I also valued the ability to let students have a look at how the virtual machine converts machine code into computation. It is for this reason that Python was an excellent choice of programming language as its very high level programming paradigm means that the unnecessary details can be abstracted away and this let me focus on the parts of the program that I wanted to draw attention to as opposed to bogging down students in pointer syntax or other clutter.
 
 ## Tutorial
 
