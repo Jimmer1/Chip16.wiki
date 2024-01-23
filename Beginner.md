@@ -34,8 +34,8 @@ Note: All values are represented in hexadecimal for consistency.
 
 Some opcodes use this format to encode operands in different ways, here are all of the different ways that opcodes may use this format:
 
-PXYQ - P and Q indicate the operation and X and Y encode the register operands.
-PXNN - P indicates the operation, X encodes the register operand and NN is a code embedded constant.
-PNNN - P encodes the operation, NNN is a code embedded pointer value.
-PX0Q - P and Q encode the operation, X encodes the register operand.
-PXRR - P and RR encode the operation, X encodes the register operand.
+* PXYQ - P and Q indicate the operation and X and Y encode the register operands.
+* PXNN - P indicates the operation, X encodes the register operand and NN is a code embedded constant.
+* PNNN - P encodes the operation, NNN is a code embedded pointer value.
+* PX0Q - P and Q encode the operation, X encodes the register operand.
+* PXRR - P and RR encode the operation, X encodes the register operand.
