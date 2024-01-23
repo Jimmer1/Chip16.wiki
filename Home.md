@@ -10,7 +10,7 @@ Some courses may require the use of specific Devices, I will specify which devic
 
 ## Course Selection
 
-### Beginner
+### [Beginner](Beginner)
 
 This course aims to teach students how the Chip16 architecture works by guiding them through writing basic programs in Chip16 assembly language.
 
