@@ -6,4 +6,25 @@ The most basic register operations are:
 
 These operations are encoded by the following two opcodes:
 
-* AR - 
+* AR  - 8XY0 - Copies the value held by register Y into register X.
+* ACR - 6XNN - Sets register X to the 8-bit value NN.
+
+I shall demonstrate their use as follows:
+
+AR
+```python
+code = [
+    0x80, 0x50 # ar r0, r5 # r0 = r5
+]
+```
+
+ACR
+```python
+code = [
+    0x6F, 0x2a # acr r15, 0x2A # r15 = 0x2A
+]
+```
+
+While basic these operations are extremely important and it is essential you understand their function before continuing.
+
+Next: [[Basic Arithmetic]]
