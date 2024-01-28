@@ -2,8 +2,8 @@
 
 ### Data Registers
 
-Chip16 has 16 16-bit registers which are denoted r0 ... rF. The rF register also functions as a carry flag for some opcodes.
-Each register has an undefined value at the beginning of the program so it is necessary to manually initialise each register with the value you require.
+Chip16 has 16 16-bit registers which are denoted r0 ... r15. The r15 register also functions as a carry flag for some opcodes.
+Each register has an undefined value at the beginning of the program so it is necessary to manually initialise each register with the value you require. All register values are represented as unsigned integers, which means that all register values are in the range 0 <= r < 2^16.
 
 ### Memory
 
