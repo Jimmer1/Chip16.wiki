@@ -6,6 +6,7 @@ The most basic register operations are:
 
 These operations are encoded by the following two opcodes:
 
+Mnemonic - Opcode - Description
 * AR  - 8XY0 - Copies the value held by register Y into register X.
 * ACR - 6XNN - Sets register X to the 8-bit value NN.
 
