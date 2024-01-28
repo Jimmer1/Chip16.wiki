@@ -40,3 +40,66 @@ Some opcodes use this format to encode operands in different ways, here are all 
 * PX0Q - P and Q encode the operation, X encodes the register operand.
 * PXRR - P and RR encode the operation, X encodes the register operand.
 
+## Chip16 Devices
+
+Chip16 offers an interface for extending the functionality of the Chip16 architecture through the use of Devices. A Device is a 'thing' that offers a simple interface and does something which is defined by the specification of the Device. This explanation is purposefully vague to allow a wide variety of Devices to offer exotic functionality. There are a number of standard devices which every Chip16 programmer can choose to use. There are enough ports for up to 16 Devices. Using Devices is completely optional but you will be unable to access data from Chip16 without one. Use of a multiple of the same Device is permitted, but each Device maintains its own state so what you do to one will not carry over to the others.
+
+### Device Interface
+A Device's interface consists of a 16-bit value and something else, the something else could be 64KB of memory, a terminal output or even a whole other computer architecture if someone has written a Device that implements one.
+
+The fundamental operations of a Device are the following 4:
+* Writing data to the Device.
+* Reading data from the Device.
+* Setting the Device's internal pointer.
+* Getting the Device's internal pointer.
+
+The way these operations are defined will be covered on the Device Opcodes page.
+
+### Standard Devices
+
+Currently there are 3 standard devices which are as follows:
+
+* ConsoleIO - This Device allows the programmer to input and output hexadecimal numeric values and ASCII characters through the console.
+* MemoryDevice - This Device allows the programmer to access 64KB of extra memory. The values of the cells is undefined.
+* RomDevice - This Device allows the programmer to access 64KB of read only memory. The use of this Device will be focused on later in the course when we start executing byte-code from files.
+
+## Including Devices
+
+Creating a Chip16 object with Devices is done as follows:
+
+```python
+import chip16
+import chip16_devices as c16d
+
+devices = [
+    c16d.ConsoleIO,
+    c16d.MemoryDevice,
+    c16d.MemoryDevice
+]
+
+code = [
+    # ... Just some byte-code
+]
+
+c16 = chip16.Chip16(code, devices)
+```
+
+If no Devices are explicitly specified then the programmer will have access to the ConsoleIO Device by default.
+
+# Executing Chip16 Programs
+
+For the time being we will write programs in byte-code in a Python list and create a Chip16 object to execute the program directly. This is the easiest way to get a program running. We will cover writing a program in a text file and executing it later.
+
+This is demonstrated below:
+
+```python
+import chip16
+
+code = [
+    0xF0, 0x01, # r0 = input()
+    0xD0, 0x02  # print(r0, hex)
+]
+
+c16 = chip16.Chip16(code)
+c16.execute()
+```
