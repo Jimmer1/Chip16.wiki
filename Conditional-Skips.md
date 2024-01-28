@@ -1,1 +1,1 @@
-.
+As part of the definition of a computer, the computer must have the ability to make decisions. This is accomplished by a handful of instructions that skip the next instruction if a condition is met. This enables you to 
