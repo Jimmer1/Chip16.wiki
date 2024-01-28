@@ -1,1 +1,1 @@
-Next Page: Assigning Values To Registers
+Next Page: [Chip16 Architecture](Chip16 Architecture)
