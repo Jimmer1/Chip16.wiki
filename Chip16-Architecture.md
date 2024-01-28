@@ -79,3 +79,5 @@ c16 = chip16.Chip16(code, devices)
 ```
 
 If no Devices are explicitly specified then the programmer will have access to the ConsoleIO Device by default.
+
+Next: [[Executing Bytecode Programs]]
