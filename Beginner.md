@@ -27,3 +27,4 @@ To start with, all programs will be shown as above; with byte-code in a list wit
 
 Next Page:
 [Chip16 Architecture](Chip16 Architecture)
+[Beginner](Beginner)
