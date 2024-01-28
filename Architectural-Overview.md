@@ -9,17 +9,7 @@ I wrote this virtual machine as a tool to facilitate learning low level programm
 In this tutorial, we shall see how to run a basic program using `Chip64`.
 Observe the bytecode below:
 
-```python
-import chip64
 
-code = [
-    0xF0, 0x01, # r0 = input()
-    0xD0, 0x02  # print(r0, hex)
-]
-
-c64 = chip64.Chip64(code)
-c64.execute()
-```
 
 This program simply reads a number in from the console in decimal then prints that number in binary.
 
@@ -46,31 +36,6 @@ PNNN - P encodes the operation, NNN is a code embedded pointer value,
 PX0Q - P and Q encode the operation, X encodes the register operand.  
 PXRR - P and RR encode the operation, X encodes the register operand.  
 
-### How to assign values to registers.
-
-There are two opcodes for assigning values to registers.
-
-AR - 8XY0  
-ACR - 6XNN  
-
-AR copies the value from register Y into register X. This is demonstrated below:
-
-```python
-code = [
-    0x80, 0x50 # copies the value held in register 5 to register 0
-]
-```
-
-ACR copies the value NN into register X
-
-ACR copies the value NN into register X, This is demonstrated below:
-
-```python
-code = [
-    0x6F, 0x2a # register[0xF] = 42
-]
-```
-
 ### How to perform numeric arithmetic.
 
 There are four opcodes for adding and subtraction operations:
@@ -79,39 +44,19 @@ Mnemonic - Opcode
 ADC - 7XNN  
 ADD - 8XY4  
 SUB - 8XY5  
-RSUB - 8XY7  
+RSUB - 8XY7
 
 ADC adds value NN to register X, without modifying the carry register, this is demonstrated below:
 
-```python
-code = [
-    0x78, 0x2a # register[8] += 42
-]
-```
 
 ADD adds register Y to register X, setting the carry flag if there is overflow and clearing if not, this is demonstrated below:
 
-```python
-code = [
-    0x84, 0x14 # register[4] += register[1]
-]
-```
-
 SUB subtracts register Y from register X, setting the carry flag if there is no borrow and clearing otherwise, this is demonstrated below:
 
-```python
-code = [
-    0x8A, 0xE5 # register[10] -= register[14]
-]
-```
+
 
 RSUB assigns to register X the value of register Y minus register X, setting the carry flag if there is no borrow and clearing otherwise, this is demonstrated below:
 
-```python
-code = [
-    0x80, 0xD7 # register[0] = register[13] - register[0]
-]
-```
 
 ### How to perform bitwise arithmetic.
 
@@ -270,13 +215,6 @@ code = [
 
 A key feature of the Chip16 VM is the ability to use Devices. Devices are modular extensions to the Chip16 architecture which
 implement additional functionality to enable the user to write more complex programs.
-
-The basic interface of a Device consists of 4 operations:
-    - Writing data to the Device.
-    - Reading data from the Device.
-    - Setting the Device's internal pointer.
-    - Getting the Device's internal pointer.
-
 This is the basic interface, what each operation does is defined by the device itself.
 
 Any given instance of the Chip16 VM can support a maximum of 16 devices.
