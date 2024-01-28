@@ -31,17 +31,6 @@ CPAC - BNNN
 
 GOTO unconditionally jumps to code address NNN, this is demonstrated below:
 
-```python
-code = [
-    # 0x1004, GOTO $4
-    0x10, # $0
-    0x04, # $1 jumps to code address $4
-    0x23, # $2
-    0x2a, # $3
-    0x87, # $4 execution carries on from here.
-    0xFE  # $5
-]
-```
 
 CPAC adds register 0 to constant NNN and sets the code pointer to this, this is demonstrated below
 
