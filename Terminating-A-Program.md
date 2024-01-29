@@ -14,4 +14,6 @@ code = [
 ]
 ```
 
+This concludes the content of this course. Next I recommend you try your hand at some exercises to ensure you have fully understood the material.
+
 Next: [[Beginner ‐ Exercises]]
