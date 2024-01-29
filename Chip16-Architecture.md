@@ -57,6 +57,8 @@ Currently there are 3 standard devices which are as follows:
 * MemoryDevice - This Device allows the programmer to access 64KB of extra memory. The values of the cells is undefined.
 * RomDevice - This Device allows the programmer to access 64KB of read only memory. The use of this Device will be focused on later in the course when we start executing byte-code from files.
 
+Note: By default, the initial value of the Device's internal pointer is 0.
+
 ## Including Devices
 
 Creating a Chip16 object with Devices is done as follows:
