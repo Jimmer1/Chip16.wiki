@@ -7,9 +7,6 @@
 
 I wrote this virtual machine as a tool to facilitate learning low level programming techniques while having an easy to learn instruction set. I also valued the ability to let students have a look at how the virtual machine converts machine code into computation. It is for this reason that Python was an excellent choice of programming language as its very high level programming paradigm means that the unnecessary details can be abstracted away and this let me focus on the parts of the program that I wanted to draw attention to as opposed to bogging down students in pointer syntax or other clutter.
 
-CALLR calls the subroutine at address rX.
-
-
 ### Using Devices.
 
 A key feature of the Chip16 VM is the ability to use Devices. Devices are modular extensions to the Chip16 architecture which
@@ -35,35 +32,7 @@ A number of standard devices are provided. They are as follows:
 
 There are 4 opcodes for interacting with Devices:
 
-Mnemonic - Opcode  
-WRITE - DXNN  
-READ - FXNN  
-DPS - 0xEX00  
-DPG - 0xEX01  
 
-WRB writes NN bytes to Device X from the memory pointed to by memory_ptr.
-RDB reads NN bytes from Device X to the memory pointed to by memory_ptr.
-DPS - sets Device X's pointer to the value held in rF.
-DPG - sets rF to Device X's internal pointer.
-
-### How to input and output from the console.
-
-Using the console I/O Device shall be demonstrated below:
-
-We shall print the value held in register 0 in hex.
-
-```python
-code = [
-    0xAA, 0xBC # memory_ptr = 0xABC
-    0xE0, 0x55 # *memory_ptr = r0
-    0xE0, 0x00 # set console to format in hex
-    0xD0, 0x02 # print the two bytes representing r0
-]
-```
-
-### How to generate random numbers
-
-### How to terminate a program
 
 Upon encountering a 0000 opcode, the program will terminate. This opcode is represented by the HALT mnemonic.
 
