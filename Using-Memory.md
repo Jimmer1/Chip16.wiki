@@ -60,4 +60,4 @@ codde = [
 
 Note: The program code is stored in the same address space as your data, so be careful not to overwrite important code with data. Conversely you may find it useful to overwrite code that is guaranteed not to be executed again with data to maximise your use of the available memory.
 
-Next: [[Generating Random Numbers]]
+Next: [[Random Number Generation]]
