@@ -14,4 +14,4 @@ code = [
 ]
 ```
 
-Next: [[Beginner - Exercises]]
+Next: [[Beginner ‐ Exercises]]
