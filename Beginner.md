@@ -14,6 +14,7 @@ I will: outline the Chip16 architecture, teach you how to write programs in byte
 * ### [[Subroutines]]
 * ### [[Using Memory]]
 * ### [[Random Number Generation]]
+* ### [[Using Devices]]
 
 Next Page:
 
