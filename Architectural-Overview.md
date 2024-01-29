@@ -1,102 +1,18 @@
+# Note This document is not meant for use, it is a copy of the old Chip64 documentation which forms the basis of the new documentation.
+
+
 # Chip16
 
 ### Motivation
 
 I wrote this virtual machine as a tool to facilitate learning low level programming techniques while having an easy to learn instruction set. I also valued the ability to let students have a look at how the virtual machine converts machine code into computation. It is for this reason that Python was an excellent choice of programming language as its very high level programming paradigm means that the unnecessary details can be abstracted away and this let me focus on the parts of the program that I wanted to draw attention to as opposed to bogging down students in pointer syntax or other clutter.
 
-## Tutorial
-
-In this tutorial, we shall see how to run a basic program using `Chip64`.
-Observe the bytecode below:
-
-
-
-This program simply reads a number in from the console in decimal then prints that number in binary.
-
-The `Chip64` library requires the `numpy` python library as an external dependency.
-
-
-
-### How to perform basic control flow.
-
-Control flow in the Chip64 architecture typically takes the form of skipping the next instruction and unconditional jumps.
-
-#### Unconditional Jumps
-
-There are two opcodes that perform unconditional jumps:
-
-Mnemonic - Opcode  
-GOTO - 1NNN  
-CPAC - BNNN  
-
-GOTO unconditionally jumps to code address NNN, this is demonstrated below:
-
-
-CPAC adds register 0 to constant NNN and sets the code pointer to this, this is demonstrated below
-
-```python
-code = [
-    0x60, 0x2,  # register[0] = 2
-    0xB0, 0x04, # goto register[0] + 4 essentially goto $6
-    0x23, 0x65, # this gets skipped.
-    0x80, 0     # execution resumes here.
-]
-```
-
-#### Skipping Instructions
-
-There are four opcodes that skip the next instruction.
-
-Mnemonic - Opcode  
-SNEC - 3XNN  
-SNUEC - 4XNN  
-SNE - 5XY0  
-SNUE - 9XY0  
-
-SNEC skips the next instruction if register X is equal to constant NN. This is demonstrated below:
-
-```python
-code = [
-    0x30, 0x00 # if register[0] == 0 then
-    0x70, 0x01 # skip register[0] += 1
-]
-```
-
-SNUEC skips the next instruction if register X is unequal to constant NN. This is demonstrated below:
-
-```python
-code = [
-    0x40, 0x00   # if register[0] != 0 then
-    0x70, 0x1 # skip register[0] += 1
-]
-```
-
-SNE skips the next instruction if register X is equal to register Y. This is demonstrated below:
-
-```python
-code = [
-    0x50, 0x10, # if register[0] == register[1] then
-    0x70, 0x01  # skip register[0] += 1
-]
-```
-
-SNUE skips the next instruction if register X is unequal to register Y. This is demonstrated below:
-
-```python
-code = [
-    0x90, 0x10, # if register[0] != register[1] then
-    0x70, 0x01  # skip register[0] += 1
-]
-```
-
 ### How to call and return from subroutines.
 
 There are two opcodes for calling and returning from subroutines:
 
 Mnemonic - Opcode
-RET - 01EE
-CALL - 2NNN
-CALLR - EX1C
+
 
 CALL calls the subroutine at address NNN, CALL pushes the code pointer onto the top of the stack then sets the code pointer to NNN.
 
@@ -171,65 +87,6 @@ code = [
 ```
 
 ### How to generate random numbers
-
-There is a single opcode for generating random numbers:
-
-Mnemonic - Opcode  
-BAR - CXNN  
-
-BAR sets register X to be a randomly generated integer in the range [0, 255] bitwise and constant NN.
-This is demonstrated below:
-
-```python
-code = [
-    0xC5, 0x00 # register[5] = rand(0, 255) & 0 
-]
-```
-
-### How to read and write from memory
-
-There are four opcodes for reading and writing to memory:
-
-Mnemonic - Opcode  
-SMP - ANNN  
-RMP - EX1D
-MPAR - EX1E  
-SPL - EX55  
-LD - EX65  
-
-SMP sets the memory address to constant NNN. This is demonstrated below:
-
-```python
-code = [
-    0xAA, 0xBC # memory pointer = 0xABC
-]
-```
-
-RMP sets register X to the value of memory ptr.
-
-MPAR increments the memory pointer by the value held in register X. This is demonstrated below:
-
-```python
-code = [
-    0xE0, 0x1E # memory pointer += register[0]
-]
-```
-
-SPL writes the contents of register X to memory. Data is written in a big endian format from the memory pointer without modifying the memory pointer. This is demonstrated below:
-
-```python
-code = [
-    0xE5, 0x55 # write register 5 to memory.
-]
-```
-
-LD reads from the memory pointed to by the memory pointer and writes these data to registers 0 to X inclusive. Data is read in a big endian format from register 0 first to register X last. This is demonstrated below:
-
-```python
-code = [
-    0xE6, 0x65 # load from memory pointer to register 6.
-]
-```
 
 ### How to terminate a program
 
