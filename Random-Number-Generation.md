@@ -13,3 +13,5 @@ code = [
 ```
 
 While of limited utility to some, this instruction may prove useful.
+
+Next: [[Using Devices]]
