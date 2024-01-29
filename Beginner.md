@@ -8,4 +8,5 @@ I will: outline the Chip16 architecture, teach you how to write programs in byte
 * [[Chip16 Architecture]]
 
 Next Page:
-[[Chip16 Architecture]]
+### [[Chip16 Architecture]]
+### [[Assigning Values To Registers]]
