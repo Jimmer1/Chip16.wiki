@@ -7,21 +7,7 @@
 
 I wrote this virtual machine as a tool to facilitate learning low level programming techniques while having an easy to learn instruction set. I also valued the ability to let students have a look at how the virtual machine converts machine code into computation. It is for this reason that Python was an excellent choice of programming language as its very high level programming paradigm means that the unnecessary details can be abstracted away and this let me focus on the parts of the program that I wanted to draw attention to as opposed to bogging down students in pointer syntax or other clutter.
 
-### How to call and return from subroutines.
-
-There are two opcodes for calling and returning from subroutines:
-
-Mnemonic - Opcode
-
-
-CALL calls the subroutine at address NNN, CALL pushes the code pointer onto the top of the stack then sets the code pointer to NNN.
-
 CALLR calls the subroutine at address rX.
-
-RET returns from the current current subroutine. This instruction sets the code pointer to the to value held at the top of the call stack then pops the call stack.
-
-These opcodes are demonstrated below:
-
 
 
 ### Using Devices.
