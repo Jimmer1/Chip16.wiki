@@ -26,7 +26,39 @@ What happens when a number of bytes are written to a Device is Device specific. 
 
 I shall use the ConsoleIO Device to demonstrate how these instructions are used, the interface is the same across Devices.
 
+Recall: By default, the ConsoleIO Device is in port 0.
 
+WRB
 ```python
 code = [
-    
+    0x60, 0x00, # acr r0, 0 # r0 = 0
+    0x60, 0x00, # acr r0, 0 # r0 = 0
+    0xA0, 0x00, # smp 0     # M = 0
+    0xD0, 0x04  # wrb d0, 4 # write(d0, 4)
+]
+```
+
+RDB
+```python
+code = [
+    0xA0, 0x00, # smp $     # M = 4
+    0xF0, 0x04, # rdb d0, 4 # read(d0, 4)
+]
+```
+
+DPS
+```python
+code = [
+    0x6F, 0x01, # acr r15, 0x01 # r15 = 1
+    0xE0, 0x00, # dps d0        # d0.P = r15
+]
+```
+
+DPG
+```python
+code = [
+    0xE0, 0x01 # dpg d0 # r15 = d0.P
+]
+```
+
+Next: Terminating A Program
