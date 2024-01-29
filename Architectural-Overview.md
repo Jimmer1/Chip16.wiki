@@ -22,18 +22,7 @@ RET returns from the current current subroutine. This instruction sets the code 
 
 These opcodes are demonstrated below:
 
-```python 
-code = [
-    0x20, 0xFF, # calls the instruction at $0xFF.
-    0xD0, 0,    # print register 0
-    # .
-    # .
-    # .
-    # $0xFF
-    0x80, 0x10, # register[0] += register[1]
-    0x1, 0xEE   # returns from the subroutine
-]
-```
+
 
 ### Using Devices.
 
