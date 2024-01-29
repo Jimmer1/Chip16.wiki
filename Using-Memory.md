@@ -1,4 +1,4 @@
-A program which only has 32 bytes of register storage available obviously won't be very useful. It is for this reason that Chip16 has 2KB of memory for the programmer to use directly. As detailed in the [[Chip16 Architecture]], memory is accessed through a [[pointer|https://en.wikipedia.org/wiki/Pointer_(computer_programming)]] M. This means that storing data in RAM is slightly slower than keeping the data in a register but is necessary should you need to store more information than will fit in a register.
+A program which only has 32 bytes of register storage available obviously won't be very useful. It is for this reason that Chip16 has 4KB of memory for the programmer to use directly. As detailed in the [[Chip16 Architecture]], memory is accessed through a [[pointer|https://en.wikipedia.org/wiki/Pointer_(computer_programming)]] M. This means that storing data in RAM is slightly slower than keeping the data in a register but is necessary should you need to store more information than will fit in a register.
 
 There are 3 opcodes for working with the memory pointer:
 
