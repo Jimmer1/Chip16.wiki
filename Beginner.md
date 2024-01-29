@@ -11,6 +11,9 @@ I will: outline the Chip16 architecture, teach you how to write programs in byte
 * ### [[Bitwise Arithmetic]]
 * ### [[Unconditional Jumps]]
 * ### [[Conditional Skips]]
+* ### [[Subroutines]]
+* ### [[Using Memory]]
+* ### [[Random Number Generation]]
 
 Next Page:
 
