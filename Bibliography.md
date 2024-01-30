@@ -1,4 +1,4 @@
-The wikipedia page on the Chip8 virtual machine can be useful background reading:  
+The wikipedia page on the Chip8 virtual machine can be useful background reading, it is the architecture that served as the basis for mine but there is little compatibility between the two:  
 https://en.wikipedia.org/wiki/CHIP-8
 
 The design of the SHR and SHL opcodes is heavily based on the SHR/SHL opcodes from the x86 instruction set. More information can be found here:  
