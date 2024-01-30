@@ -37,3 +37,7 @@ This course aims to teach students how to write assemblers and compilers for the
 ### Games
 
 This course aims to teach students how to write simple 2D games for the Chip16.
+
+# Appendix
+
+### [[Opcode Table]]
