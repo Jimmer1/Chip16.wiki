@@ -1,0 +1,7 @@
+# Bibliography
+
+The wikipedia page on the Chip8 virtual machine can be useful background reading:  
+https://en.wikipedia.org/wiki/CHIP-8
+
+The design of the SHR and SHL opcodes is heavily based on the SHR/SHL opcodes from the x86 instruction set. More information can be found here:  
+https://c9x.me/x86/html/file_module_x86_id_285.html
