@@ -82,10 +82,3 @@ This software exposes the `Chip64` object through which the user interacts with 
 Due to `Python`'s object oriententation model, there are a litany of internal implementation methods which are also exposed.
 These methods should not be relied upon, nor should any code depend on any undocumented behaviour of the library.
 
-### Bibliography
-
-The wikipedia page on the Chip8 virtual machine can be useful background reading:  
-https://en.wikipedia.org/wiki/CHIP-8
-
-The design of the SHR and SHL opcodes is heavily based on the SHR/SHL opcodes from the x86 instruction set. More information can be found here:  
-https://c9x.me/x86/html/file_module_x86_id_285.html
