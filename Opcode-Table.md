@@ -31,6 +31,7 @@ I have compiled this opcode table for ease of reference.
 | BAR  | CXNN  | R[X] $\to$ randint[0, 256) & NN  | 16  |
 | HALT  | 0000  | Program stop  | 1  |
 
+Note: Device opcodes have been omitted because it cannot be known how long each device will take to perform each instruction.
 
 1)
 $$ carry(A + B) = 
