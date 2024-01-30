@@ -52,7 +52,7 @@ code = [
 
 LD
 ```python
-codde = [
+code = [
     0xA0, 0x00, # smp 0x000 # M = 0
     0xE0, 0x65  # ld r0     # r0 = *M
 ]
