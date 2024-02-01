@@ -4,5 +4,5 @@ Given the limited CPU clock cycles and memory of the Chip16 architecture, it wou
 
 Contents:
 
-* ### [[Multiplication | Mathematics - Multiplication]]
+* ### [[Multiplication | Mathematics ‐ Multiplication]]
 * ### [[Division]]
