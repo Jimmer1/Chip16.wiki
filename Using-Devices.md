@@ -5,8 +5,8 @@ These 4 instructions are as follows:
 Mnemonic - Opcode - Description
 * WRB - DXNN - Writes a number of bytes specified by the 8-bit constant NN from the memory pointed to by M to Device X.
 * RDB - FXNN - Reads a number of bytes from Device X, specified by the 8-bit constant NN, to the memory pointed to by M.
-* DPS - EX00 - Sets the 16-bit pointer of Device X to the value held in register 15.
-* DPG - EX01 - Sets r15 to the value of the pointer of Device X.
+* DPS - EX00 - Sets the 16-bit pointer of Device X to the value held in register 14.
+* DPG - EX01 - Sets r14 to the value of the pointer of Device X.
 
 DPS and DPG have the same effect on all Devices which is to set and get the 16-bit internal pointer.
 
