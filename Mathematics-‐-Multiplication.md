@@ -1,1 +1,1 @@
-/
+You will note that Chip16 has no in-built capacity to multiply numbers. As a result we will have to write our own routine that takes two numbers held in registers and multiplies them together.
