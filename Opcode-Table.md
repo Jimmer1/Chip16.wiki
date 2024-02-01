@@ -30,7 +30,7 @@ I have compiled this opcode table for ease of reference.
 | LD  | EX65  | R[X] $\to$ *M  | 3  |
 | BAR  | CXNN  | R[X] $\to$ randint[0, 256) & NN  | 16  |
 | HALT  | 0000  | Program stop  | 1  |
-| SUBC  | DXNN  | R[X] $\to$ R[X] $-$ NN  | 1  |
+| SBC  | DXNN  | R[X] $\to$ R[X] $-$ NN  | 1  |
 
 Note: Device opcodes have been omitted because it cannot be known how long each device will take to perform each instruction.
 
