@@ -35,3 +35,23 @@ code = [
 ]
 ```
 
+### Write The Program Exercise Solutions
+
+1) The Fibonacci series is defined as follows:
+
+```python
+code = [
+    0x61, 0x01, # acr r1, 1  # r1 = 1
+    0x62, 0x01, # acr r2, 1  # r2 = 1
+# top:
+    0x30, 0x00, # snec r0, 0
+    0x10, 0x12  # goto end
+    0x83, 0x20, # ar r3, r2  # r3 = r2
+    0x82, 0x14, # add r2, r1 # r2 += r1
+    0x81, 0x30, # ar r1, r3  # r1 = r3
+    0xD0, 0x01, # sbc r0     # r0 -= 1
+    0x10, 0x04, # goto top
+# end:
+    0x00, 0x00  # halt
+] 
+```
