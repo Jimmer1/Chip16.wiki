@@ -1,1 +1,1 @@
-Algorithms form a 
+Algorithms form a fundamental basis of computer programs. In this course we shall demonstrate their implementation at the lowest level of abstraction.
