@@ -6,4 +6,4 @@ Algorithms form a fundamental basis of computer programs. In this course we shal
 
 * ### Min & Max
 
-Next: Min & Max
+Next: [[Min & Max | Elementary Algorithms - Min & Max]]
