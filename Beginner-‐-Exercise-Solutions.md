@@ -37,8 +37,7 @@ code = [
 
 ### Write The Program Exercise Solutions
 
-1) The Fibonacci series is defined as follows:
-
+1)
 ```python
 code = [
     0x61, 0x01, # acr r1, 1  # r1 = 1
