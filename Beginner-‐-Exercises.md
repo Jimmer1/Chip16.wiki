@@ -32,3 +32,5 @@ prog_start:
     or r1, r2
     halt
 ```
+
+Next - [[Beginner - Exercise Solutions]]
