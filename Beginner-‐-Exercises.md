@@ -4,6 +4,7 @@ Here are a selection of exercises which rely only on the content of this course.
 
 Throughout this course, I have written programs in an assembly language alongside the byte-code but provided no assembler to compile these programs. This is deliberate. Back in the early days of computing it was commonplace for programmers to write their programs on paper in assembly language then compile it into machine code by hand. As practice, compile the following Chip16 assembly language snippets by hand.
 
+1)
 ```
 acr r0, 0x1
 ar r1, r0
@@ -12,6 +13,7 @@ adc r0, 0x2
 halt
 ```
 
+2)
 ```
 bar r10, 0xFF
 acr r11, 0xDA
@@ -20,6 +22,7 @@ rsub r10, r11
 halt
 ```
 
+3)
 ```
 goto prog_start
 inc:
