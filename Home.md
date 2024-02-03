@@ -1,3 +1,7 @@
+# NOTE
+
+### This documentation is highly WIP and is subject to change at any time.
+
 # Chip16 Courses
 
 I have endeavoured to provide a number of courses to act as a teaching aid for learning how to use the Chip16 architecture. Each course is standalone, requiring no knowledge or techniques learned from another. This will allow you to specialise in the areas that interest you most.
