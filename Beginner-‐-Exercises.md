@@ -36,4 +36,19 @@ prog_start:
     halt
 ```
 
+### Write the Program
+
+Given a program specification, write a Chip16 machine code program which implements the desired program.
+
+1) The Fibonacci series is defined as follows:
+
+$$ fib(n) = 
+  \begin{cases}
+    fib(n - 1) + fib(n - 2) & \quad \text{if } n > 1\\
+                          1 & \quad \text{if } n \le 1
+\end{cases} $$
+
+Given an integer n held in register r0, write a program in Chip16 machine code that computes the nth fibonacci number. Place the result in register r1.
+You may modify all registers and memory cells.
+
 Next - [[Beginner ‐ Exercise Solutions]]
