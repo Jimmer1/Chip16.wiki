@@ -33,4 +33,4 @@ prog_start:
     halt
 ```
 
-Next - [[Beginner - Exercise Solutions]]
+Next - [[Beginner ‐ Exercise Solutions]]
