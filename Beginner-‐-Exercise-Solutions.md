@@ -21,17 +21,6 @@ code = [
 ]
 ```
 
-goto prog_start
-inc:
-    adc r1, 0x1
-    ret
-prog_start:
-    acr r1, 0x10
-    call inc
-    acr r2, 0xBA
-    or r1, r2
-    halt
-
 3)
 ```python
 code = [
