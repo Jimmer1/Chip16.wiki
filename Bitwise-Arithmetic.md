@@ -15,7 +15,7 @@ Mnemonic - Opcode - Description
 * OR - 8XY1 - Computes the logical or of register X and register Y and stores the result in register X.
 * AND - 8XY2 - Computes the logical and of register X and register Y and stores the result in register X.
 * XOR - 8XY3 - Computes the logical xor of register X and register Y and stores the result in register X.
-* NOT - 8XXF - Computes the logical not of register X and stores the result in register X.
+* NOT - 8X0F - Computes the logical not of register X and stores the result in register X.
 
 I shall demonstrate the use of these opcodes as follows:
 
