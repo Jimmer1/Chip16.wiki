@@ -17,4 +17,25 @@ end:
 
 While this is a perfectly workable routine, there is a single glaring issue which is that the time taken to execute this routine scales linearly with the value of B. For a multiplication routine which may get called hundreds if not thousands of times during the course of a program, this is decidedly suboptimal.
 
-To improve the speed of such an operation, we use binary long multiplication.<sup></sup>
+To improve the speed of such an operation, we use binary long multiplication. The basic idea is to do long multiplication like one would do in base 10 but in base 2 instead. The Wikipedia article [[Binary Multiplier | https://en.wikipedia.org/wiki/Binary_multiplier]] explains this concept well.
+
+This is implemented below:
+
+```
+mul:
+acr r2, 0x0 # total = 0
+acr r3, 0x0 # r3 = 0
+LOOP_TOP:
+snec r3, 0x10 # skip next if r3 == 16
+goto LOOP_END
+shr r0, 0x1
+snec rF, 0x0
+add r2, r1
+shl r1, 1
+adc r3, 0x1
+goto LOOP_TOP
+LOOP_END:
+ret
+```
+
+While this multiplication takes constant time and thus is more efficient for larger inputs than the first algorithm shown. It is considerably slower for smaller inputs and the code is much larger.
