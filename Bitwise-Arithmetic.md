@@ -40,6 +40,13 @@ code = [
 ]
 ```
 
+NOT
+```python
+code = [
+    0x8B, 0x0F, # not r11 # r11 = ~r11
+]
+```
+
 Shift Instructions:
 
 Shift instructions move every single bit in the register operand either to the left or right by a specified number of places. This naturally leads to bits being shifted in and shifted out. Shifted in bits have the value of 0 in our case as all values are unsigned, this is shown below using 4 bit values for convenience:
