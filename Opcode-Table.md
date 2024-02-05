@@ -11,7 +11,7 @@ I have compiled this opcode table for ease of reference.
 | OR  | 8XY1  | R[X] $\to$ R[X] \| R[Y]  | 1  |
 | AND  | 8XY2  | R[X] $\to$ R[X] \& R[Y]  | 1  |
 | XOR  | 8XY3  | R[X] $\to$ R[X] \^ R[Y]  | 1  |
-| NOT  | 8XXF  | R[X] $\to$ ~R[X]  | 1  |
+| NOT  | 8X0F  | R[X] $\to$ ~R[X]  | 1  |
 | SHR  | 8XY6  | R[X] $\to$ R[X] >> Y <br/> R[15] $\to$ nth_bit(R[X], Y)***  | 1  |
 | SHL  | 8XYE  | R[X] $\to$ R[X] << Y <br/> R[15] $\to$ nth_bit(R[X], 16 - Y)  | 1  |
 | GOTO  | 1NNN  | PC $\to$ NNN  | 1  |
