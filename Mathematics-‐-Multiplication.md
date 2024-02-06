@@ -8,7 +8,7 @@ in registers and multiplies them together. We need to implement such a routine i
 Given values A,B held in registers r0, r1. The most naive approach would be to simply write a subroutine that adds A to A (B-1) times (So if B=1, A does not change). Example code is given as follows:
 
 ```
-mul:
+rep_mul:
     ar r4, r0
 loop_top:
     sbc r1, 0x1
@@ -29,23 +29,22 @@ To improve the speed of such an operation, we use binary long multiplication. Th
 This is implemented below:
 
 ```
-mul:
-acr r2, 0x0 # total = 0
-acr r3, 0x0 # r3 = 0
+long_mul: # r0 --> r1 * r2
+acr r4, 0x0 # r2 = 0
 LOOP_TOP:
-snec r3, 0x10 # skip next if r3 == 16
+snec r0, 0x0 # skip next if r0 == 0
 goto LOOP_END
-shr r0, 0x1
+shr r1, 0x1
 snec rF, 0x0
-add r2, r1
-shl r1, 1
-adc r3, 0x1
+add r4, r2
+shl r2, 1
 goto LOOP_TOP
 LOOP_END:
 ret
 ```
 
-While this multiplication takes constant time and thus is more efficient for larger inputs than the first algorithm shown. It is considerably slower for smaller inputs and the code is much larger than the very naive approach.
+Let's compare the performance of these two operations:
 
-Rather than throwing this code out and using a different algorithm, we may instead make an intelligent observation to reduce its runtime. This being that the algorithm may stop when the routine has reached the highest order bit in the largest operand.
+TODO: Add performace stats for numbers across the range [0, 2^16)
 
+Next: [[Mathematics - Division]]
