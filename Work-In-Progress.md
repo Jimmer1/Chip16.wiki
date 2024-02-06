@@ -1,5 +1,4 @@
-# Note This document is not meant for use, it is a copy of the old Chip64 documentation which forms the basis of the new documentation.
-
+# Note This document is not meant for use, it is essentially a dumping ground for all documentation that isn't ready for use in context.
 
 # Chip16
 
