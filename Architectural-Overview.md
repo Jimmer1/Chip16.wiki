@@ -82,3 +82,53 @@ This software exposes the `Chip64` object through which the user interacts with 
 Due to `Python`'s object oriententation model, there are a litany of internal implementation methods which are also exposed.
 These methods should not be relied upon, nor should any code depend on any undocumented behaviour of the library.
 
+WIP:
+```
+grid_mul:
+# r0 --> r1*r2
+goto code
+# manually computed lookup table.
+db 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45
+db 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60
+db 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75
+db 36, 42, 48, 54, 60, 66, 72, 78, 84, 90
+db 49, 56, 63, 70, 77, 84, 91, 98, 105
+db 64, 72, 80, 88, 96, 104, 112, 120
+db 81, 90, 99, 108, 117, 126, 135
+db 100, 110, 120, 130, 140, 150
+db 121, 132, 143, 154, 165
+db 144, 156, 168, 180
+db 169, 182, 195
+db 196, 210
+db 225
+code:
+# swap M, N if N >= M
+ar r4, r2
+sub r4, r1
+snec r15, 1
+goto swapend
+ar r4, r2
+ar r2, r1
+ar r1, r4
+swapend:
+# we can safely assume M >= N
+
+
+
+snec r2, 1
+goto skip1
+ar r0, r1
+ret
+skip1:
+snec r2, 2
+goto skip2
+add r1, r1
+ar r0, r1
+ret
+skip2:
+# use lookup table
+
+
+
+
+```
