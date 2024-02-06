@@ -81,6 +81,18 @@ This software exposes the `Chip64` object through which the user interacts with 
 Due to `Python`'s object oriententation model, there are a litany of internal implementation methods which are also exposed.
 These methods should not be relied upon, nor should any code depend on any undocumented behaviour of the library.
 
+## Mathematics - Multiplication
+# Using The Grid Method
+
+We may employ the grid method, having stored a set of pre-computed results. In base 10, one will have memorised the times tables for numbers smaller than 10, as we work in base-2, we memorise the times tables for numbers strictly smaller than 16. This would lead to a lookup table that is 225 bytes wide, We may reduce this considerably by performing the following optimisations:
+
+* Store only the values for M $x$ N where M $\ge$ N. This reduces the table in size to 120 bytes.
+* Remove all entries where N $=$ 1, since this trivially gives the value M. We are now down to 105 bytes.
+* Remove the values for which N $=$ 2, since this can be handled by a single add instruction. We are now down to 91 bytes.
+* Remove all values for which N $=$ 3, since this can be handled by a shift and add. We are now down to 78 bytes.
+
+As a result of these optimisations, we must be careful about how we access data from the lookup table.
+
 WIP:
 ```
 grid_mul:
@@ -126,8 +138,4 @@ ar r0, r1
 ret
 skip2:
 # use lookup table
-
-
-
-
 ```
